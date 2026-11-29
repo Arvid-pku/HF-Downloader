@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Hugging Face Batch Downloader
-// @namespace    https://github.com/Arvid-pku/HF-Downloader
+// @namespace    http://tampermonkey.net/
 // @version      2.0.0
 // @description  Select files and folders in a Hugging Face model, dataset or Space repository, then download them in one go or copy huggingface-cli, wget or curl commands.
 // @author       Xunjian Yin
